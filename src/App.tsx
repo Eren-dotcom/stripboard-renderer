@@ -15,7 +15,7 @@ export default function App() {
         <p>Flight-ops paper strips as an OpenUI component library. A model emits OpenUI Lang; StripBoard draws the decision. Pick a brief — the layout morphs, only StripBoard components render.</p>
         <nav className="sb-presets">
           {PRESETS.map((p) => (
-            <button key={p.id} className={p.id === active.id ? "on" : ""} onClick={() => setActive(p)}>{p.label}</button>
+            <button key={p.id} aria-pressed={p.id === active.id} className={p.id === active.id ? "on" : ""} onClick={() => setActive(p)}>{p.label}</button>
           ))}
           <button className="ghost" onClick={() => setShowCode(!showCode)}>{showCode ? "Hide" : "Show"} generated code</button>
         </nav>
