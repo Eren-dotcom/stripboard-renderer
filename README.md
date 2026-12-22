@@ -5,6 +5,8 @@ Burn The Chat **Renderer** track. A model emits OpenUI Lang; StripBoard draws th
 decision as cream paper flight strips on a dark steel board — verdict first,
 scope visibly cut, risks capped at three.
 
+![StripBoard demo — This Hackathon preset, GO strip, cut gauge, generated OpenUI Lang](screenshot.png)
+
 Built only on `@openuidev/react-lang`: every component is a `defineComponent`
 with a Zod schema + description, assembled with `createLibrary`, rendered with
 `Renderer`. No stock OpenUI components are used.
@@ -47,6 +49,7 @@ dragging a `CutGauge` logs the `@ToAssistant` action.
 ```bash
 npm install
 npm run dev     # demo app
+npm test        # preset smoke test: StripBoard-only components, Board root, <=3 risks
 npm run build   # tsc + vite build
 ```
 
@@ -60,3 +63,8 @@ Instrument Sans body, JetBrains Mono labels.
 
 Preset programs are hand-authored examples of model output (no live LLM call in
 the demo); `PriceFloorCard` shows `—` until a real pricing source is wired.
+`stripboard-demo.mp4` is an animated explainer, not a screen recording;
+`screenshot.png` is a real headless capture of the built demo (2026-12-22).
+No live deployment yet — run locally with the commands above.
+
+MIT licensed — see `LICENSE`. CI runs `npm test` + `npm run build` on push.
